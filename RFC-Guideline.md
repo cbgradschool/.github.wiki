@@ -15,3 +15,6 @@ Every RFC has a lifecycle. The life cycle has the following phases:
 + Active: The RFC has been accepted and the implementation work is complete.
 + Dropped: The authors have decided not to move forward with the changes proposed in this RFC. This might even happen after the proposal was approved.
 + Superseded: The changes proposed on this RFC aren't in effect anymore, the document is kept for historical purposes and there is a new RFC that’s more current.
+
+## Approval
+The proposal should be posted with a date by which the author would like to see the approval decision to be made. How much time is given to comment depends on the size and complexity of the proposed changes. Anything between 1 week and 3 weeks seems like a reasonable timespan. Driving the actual decisions should follow the lazy majority approach. If a discussion is still going strong once it’s approaching the initially set date, the author(s) might consider extending the time for discussion. This should happen explicitly and be announced in the email that starts the [DISCUSS] thread.
