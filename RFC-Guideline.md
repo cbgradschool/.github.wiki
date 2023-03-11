@@ -1,0 +1,10 @@
+# Collaboration
+Authors must address all comments written by the deadline. This doesn't mean every comment and suggestion must be accepted and incorporated, but they must be carefully read and responded to. Comments written after the deadline may be addressed by the author, but they should be considered as a lower priority.
+
+Every RFC has a lifecycle. The life cycle has the following phases:
++ Draft: This is the initial state of the RFC, before the author(s) have started the discussion and are still working on the proposal.
++ Discussion: Once the [DISCUSS] email has been sent to the mailing list, the proposal should be transitioned to this state.
++ Development: The deadline for comments on this RFC has passed and the authors have decided to go ahead with it. The work proposed by the RFC is being implemented right now.
++ Active: The RFC has been accepted and the implementation work is complete.
++ Dropped: The authors have decided not to move forward with the changes proposed in this RFC. This might even happen after the proposal was approved.
++ Superseded: The changes proposed on this RFC aren't in effect anymore, the document is kept for historical purposes and there is a new RFC that’s more current.
