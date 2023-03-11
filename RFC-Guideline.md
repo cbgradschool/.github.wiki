@@ -1,3 +1,10 @@
+## Before writing a RFC, please consider:
+Writing an RFC should be entirely voluntary. There is always the option of going straight to a pull request. However, for larger changes, it might be wise to de-risk the risk of rejection of the pull request by first gathering input from the community. Therefore it’s up to every member of our community to decide themselves when they want to reach for this tool.
+        
+It’s encouraged to write an RFC for any major change. A major change might be:
++ Addition of any major new feature or subsystem
++ Changes that impact existing, public APIs. This includes Java APIs, but also things like GFSH commands and externally exposed protocols.
+
 ## Collaboration
 Authors must address all comments written by the deadline. This doesn't mean every comment and suggestion must be accepted and incorporated, but they must be carefully read and responded to. Comments written after the deadline may be addressed by the author, but they should be considered as a lower priority.
 
