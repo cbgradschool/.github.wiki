@@ -1,4 +1,4 @@
-# Collaboration
+## Collaboration
 Authors must address all comments written by the deadline. This doesn't mean every comment and suggestion must be accepted and incorporated, but they must be carefully read and responded to. Comments written after the deadline may be addressed by the author, but they should be considered as a lower priority.
 
 Every RFC has a lifecycle. The life cycle has the following phases:
