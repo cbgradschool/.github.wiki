@@ -1,0 +1,1 @@
+A user story helps us to capture who we are building for (as a), the actions they want to perform (want to) as well as their motives (so that).
